@@ -25,6 +25,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   npm \
   htop \
   tig \
+  iproute2 \
+  iputils-ping \
  && rm -rf /var/lib/apt/lists/*
 
 ARG uid=___uid
@@ -62,5 +64,6 @@ ENV LC_ALL=C.UTF-8
 ENV LANG=C.UTF-8
 ENV PATH="/home/opencoded/.opencode/bin:${PATH}"
 ENV HTTPS_PROXY="___env_proxy"
+ENV NO_PROXY="litellm.aise.lge.com,$NO_PROXY"
 
 ENTRYPOINT ["bash"]

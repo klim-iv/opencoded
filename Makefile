@@ -22,6 +22,7 @@ start:
 	mkdir -p ${HOME}/ai/.config; \
 	mkdir -p ${HOME}/ai/workspace; \
 	docker run -it --name oc --rm --privileged --network bridge \
+	--dns $$(if [ -n "$$DNS_SERVER" ]; then echo "$$DNS_SERVER" ; else echo "8.8.8.8"; fi) \
 	-v ${PWD}/.config:/home/opencoded/.config \
 	-v ${PWD}/.local:/home/opencoded/.local \
 	-v ${PWD}/workspace:/workspace \
