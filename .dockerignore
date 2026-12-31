@@ -19,3 +19,7 @@ coverage/
 
 .idea/
 .vscode/
+
+workspace/
+.config/
+.local/
