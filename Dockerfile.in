@@ -62,7 +62,7 @@ RUN echo 'alias ll="ls -la"' >> ~/.bashrc; \
 ENV TERM=xterm-256color
 ENV LC_ALL=C.UTF-8
 ENV LANG=C.UTF-8
-ENV PATH="/home/opencoded/.opencode/bin:${PATH}"
+ENV PATH="/home/opencoded/.opencode/bin:/home/opencoded/.local/bin:${PATH}"
 ENV HTTPS_PROXY="___env_proxy"
 ENV NO_PROXY="litellm.aise.lge.com,$NO_PROXY"
 
